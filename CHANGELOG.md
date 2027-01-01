@@ -3,9 +3,10 @@
 All notable changes to Strata Remote. For bug reports use Issues;
 the source code is private and lives in a private repository.
 
-## Unreleased — on `main` since 1.0.0
+## 1.0.0 — 2026-12-27, updated 2027-01-01
 
-Not shipped yet; lands with the next release.
+Closed beta release, updated with the features below already available to
+testers in the current 1.0.0 build.
 
 - **Conversation titles** — the model names each chat with a short topic title
   on its first answer; fresh chats wear a timestamp tag (`dd/MM · HH:mm`)
@@ -25,11 +26,6 @@ Not shipped yet; lands with the next release.
 - **Launcher icon** — the adaptive icon wears the refreshed brand mark, padded
   inside the safe zone.
 - **CI** — instrumented test job is blocking; actions bumped off Node.js 20.
-
-## 1.0.0 — 2026-12-27
-
-Closed beta release.
-
 - Package name `com.turtlinbytes.strataremote` on the TurtlinBytes developer profile.
 - UI localized: English by default, Italian on devices set to Italian.
 - QR-code connect to a Strata server (address and key included), streaming chat,
