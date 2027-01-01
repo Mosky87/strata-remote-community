@@ -1,5 +1,5 @@
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3ddc84?logo=android&logoColor=white)
-![Closed beta 1.0.0](https://img.shields.io/badge/closed%20beta-1.0.0-0ab887)
+![Closed beta](https://img.shields.io/badge/closed%20beta-0ab887)
 ![Source is private](https://img.shields.io/badge/source-private-111827?logo=github)
 ![Feedback welcome](https://img.shields.io/badge/feedback-welcome-0ea5e9)
 
@@ -9,7 +9,7 @@
 
 Strata Remote is the Android companion for [Strata](https://github.com/Niko1221/Strata), the local inference engine running on *your* hardware. Streaming chat, tool calls on your phone and a biometric lock — with no cloud relay, no account and no hosted model.
 
-**Status: closed beta (1.0.0, 2026-12-27).** Access is by sign-up form; testers are added manually. The app source is private during beta — this repository is the public feedback hub and changelog.
+**Status: closed beta.** Access is by sign-up form; testers are added manually. The app source is private during beta — this repository is the public feedback hub and changelog.
 
 [**Join the closed beta**](https://forms.gle/2grJfR9HQ9rFJqhQA) · [Website](https://turtlinbytes.com/strata-remote/) · [Changelog](CHANGELOG.md) · [Report a bug](https://github.com/Mosky87/strata-remote-community/issues) · [Privacy](https://turtlinbytes.com/privacy/)
 
@@ -23,27 +23,21 @@ Strata Remote is the Android companion for [Strata](https://github.com/Niko1221/
 
 There is no hosted model and no TurtlinBytes server in the path: the app talks directly to the server you configure. Strata Remote is built and tested against a Strata server; other endpoints are not a supported configuration during beta.
 
-## ✨ In the current beta (1.0.0)
+## ✨ In the current beta
 
 - 💬 **Streaming chat** — answers arrive token by token from your Strata server, with a **Stop** button that really cancels the request.
 - 🛠️ **Tool calls on the phone** — the model can ask the phone for the time or a sum, and (with a folder you link) to list or read files inside it, shown inline.
 - 📎 **Attachments** — photos, text/code files (inlined, 100 KB cap) or a folder the model browses on demand, safely inside the linked tree.
 - 🔗 **QR quick-connect** — scan a host-generated code (address + key) and the form fills itself.
 - 🔐 **Biometric lock** — sessions that use an API key ask for biometrics or the device PIN. Credentials stay on the phone, sealed with AES256-GCM in the Android Keystore.
-- 🗂️ **On-device history** — chats persist locally (Room) on your phone only; uninstalling the app removes them.
+- 🗂️ **On-device history** — chats persist locally (Room) on your phone only; uninstalling the app removes them. History is capped at ten conversations (oldest pruned), with clear-all behind a confirmation.
+- 🏷️ **Conversation titles** — generated automatically, and you can rename any chat by hand.
+- 📤 **Markdown export** — export the open chat as Markdown.
+- 🗄️ **Settings drawer** — resume saved conversations and pick theme and language from one place.
+- 🔌 **Session control** — a clear *Connected* label, a Disconnect button, and auto-end after 15 idle minutes.
 - 🩺 **Logs & support report** — network calls are timed and logged on-device; you choose what to copy or attach to a support mail. Nothing is uploaded silently.
 - 🌗 **Theme and languages** — light/dark/system theme; interface in ten languages (English, Italian, German, Spanish, French, Hindi, Japanese, Portuguese, Russian, Chinese).
 - 🚫 **No telemetry, no ads, no third-party SDKs, no account.**
-
-## 🚧 Coming in the next build (not in 1.0.0 yet)
-
-Already on `main`, shipping with the next release — see [CHANGELOG.md](CHANGELOG.md) under *Unreleased*:
-
-- Auto-generated conversation titles, with manual rename.
-- Markdown export of the open chat.
-- History capped at ten conversations, oldest pruned, clear-all with confirmation.
-- Settings drawer with saved-conversation resume, theme and language pickers.
-- Session control: *Connected* label, Disconnect button, auto-end after 15 idle minutes.
 
 ## 🚀 Quick start
 
@@ -96,9 +90,9 @@ No source code lives here, and none will be committed here.
 
 **La tua AI locale, in tasca.** Strata Remote è l'app Android companion di [Strata](https://github.com/Niko1221/Strata): chat in streaming dal server che gira sul tuo PC, tool call sul telefono, allegati foto/file, accoppiamento QR e blocco biometrico. Niente cloud, niente account, nessun modello ospitato da noi: l'app parla direttamente col tuo server, in LAN o tramite un tunnel che configuri tu (Tailscale, Cloudflare).
 
-**Stato: closed beta 1.0.0** (Android 8.0+). L'accesso è tramite [form di iscrizione](https://forms.gle/2grJfR9HQ9rFJqhQA); i tester vengono aggiunti manualmente, entro 48 ore. <!-- CONFERMA MARCO --> La beta è gratuita. Ti serve un PC con un server Strata raggiungibile dal telefono.
+**Stato: closed beta** (Android 8.0+). L'accesso è tramite [form di iscrizione](https://forms.gle/2grJfR9HQ9rFJqhQA); i tester vengono aggiunti manualmente, entro 48 ore. <!-- CONFERMA MARCO --> La beta è gratuita. Ti serve un PC con un server Strata raggiungibile dal telefono.
 
-Titoli automatici delle conversazioni, export markdown, cronologia limitata a dieci chat, drawer impostazioni e controllo sessione arrivano con la prossima build: non sono ancora nella 1.0.0 (vedi [CHANGELOG.md](CHANGELOG.md)).
+Nella beta attuale ci sono anche titoli automatici delle conversazioni con rinomina manuale, export markdown della chat aperta, cronologia limitata a dieci conversazioni (le più vecchie vengono rimosse, con cancellazione totale previa conferma), drawer impostazioni con ripresa delle conversazioni salvate e scelta di tema/lingua, e controllo sessione con indicatore *Connected*, pulsante Disconnect e chiusura automatica dopo 15 minuti di inattività.
 
 - 🐞 Bug o idea: [issue](https://github.com/Mosky87/strata-remote-community/issues)
 - 🧪 Iscrizione closed beta: https://forms.gle/2grJfR9HQ9rFJqhQA

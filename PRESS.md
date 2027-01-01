@@ -6,14 +6,14 @@ Everything a blog, channel or community post needs about **Strata Remote**, in o
 
 **What it is:** Strata Remote is the Android companion for [Strata](https://github.com/Niko1221/Strata), the open-source local inference engine. It turns the model you serve at home into a private chat app on your phone: streaming answers, tool calls executed on the phone, photo and file attachments — all over your LAN or a tunnel you control (Tailscale, Cloudflare). No cloud, no account, no token metering, no hosted model: your hardware, your model.
 
-**Status:** closed beta 1.0.0 (2026-12-27). Testers join through a sign-up form and are added manually (allow up to 48 hours). <!-- CONFERMA MARCO: tempo attivazione --> A public Google Play listing is in preparation; there is no public download yet.
+**Status:** closed beta. Testers join through a sign-up form and are added manually (allow up to 48 hours). <!-- CONFERMA MARCO: tempo attivazione --> A public Google Play listing is in preparation; there is no public download yet.
 
 **Facts at a glance**
 
 |  |  |
 | --- | --- |
 | Platform | Android 8.0+ (API 26), phone |
-| Status | Closed beta 1.0.0 — sign-up form, manual tester activation |
+| Status | Closed beta — sign-up form, manual tester activation |
 | Price | Free during beta <!-- CONFERMA MARCO: modello futuro --> |
 | Source | Private during beta; public feedback hub and changelog |
 | Server required | Your own Strata server, reachable on LAN or via your tunnel. Other endpoints are not a supported beta configuration |
@@ -29,30 +29,23 @@ Everything a blog, channel or community post needs about **Strata Remote**, in o
 | --- | --- |
 | ![Connect screen](assets/screenshots/connect.png) | ![Chat with a tool call](assets/screenshots/chat-tool-call.png) |
 | Connect: LAN address, QR pairing, served models with load state. | Chat: streamed answer with a `get_current_time` tool call. |
-| ![Attachments menu](assets/screenshots/attachments.png) | |
-| Attach a photo, a text file, or link a folder for context. | |
+| ![Attachments menu](assets/screenshots/attachments.png) | ![Settings drawer](assets/screenshots/settings-drawer.png) |
+| Attach a photo, a text file, or link a folder for context. | Settings drawer: resume saved conversations, theme and language pickers. |
 
-<!-- NOTA: settings-drawer.png mostra feature Unreleased (drawer, history max 10, titolo auto):
-     non usarla finché la prossima build non è rilasciata, oppure didascalia "next build preview". -->
-
-## Feature list — in the current beta (1.0.0)
+## Feature list — in the current beta
 
 - Streaming chat with a Stop button that really cancels the request.
 - Tool calls executed on the phone (time, sums, list/read inside a linked folder), rendered inline.
 - Attachments: photo, text/code file inlined (100 KB cap), folder linked as on-demand context.
 - QR pairing: address + key encoded once, scanned once.
 - Biometric/PIN gate for sessions that use an API key; keys sealed (AES256-GCM, Android Keystore).
-- On-device chat history (Room); nothing leaves the phone except traffic to your server.
+- On-device chat history (Room), capped at ten conversations with oldest pruned and clear-all behind a confirmation; nothing leaves the phone except traffic to your server.
+- Auto-generated conversation titles, with manual rename.
+- Markdown export of the open chat.
+- Settings drawer with saved-conversation resume, theme and language pickers.
+- Session control: *Connected* label, Disconnect button, auto-end after 15 idle minutes.
 - On-device logs and support report you choose to share. No telemetry, no ads, no account.
 - Light/dark/system theme; interface in ten languages.
-
-## Coming in the next build (not shipped yet)
-
-- Auto-generated conversation titles, editable by hand.
-- Markdown export of a conversation.
-- History capped at ten sessions, oldest pruned, clear-all with confirmation.
-- Settings drawer: saved-conversation resume, theme/language pickers.
-- Session control: Connected/Disconnect, auto-end after 15 idle minutes.
 
 ## Ready-to-post copy
 
